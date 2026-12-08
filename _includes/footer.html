@@ -1,57 +1,51 @@
-{% if site.footer_fixed %}
-<footer class="fixed-bottom">
-  <div class="container mt-0" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
-    <div>
-      &copy; Copyright {{ site.time | date: '%Y' }} {{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}. {{
-      site.footer_text }}
-      <span class="footer-legal" style="margin-left: 0.25rem;">
+<footer class="site-footer">
+  <div class="site-footer-wrap">
+    <hr class="site-footer-divider" aria-hidden="true">
+    <div class="site-footer-inner">
+      <div class="site-footer-meta">
+        <span>&copy; {{ site.time | date: '%Y' }} {{ site.first_name }} {{ site.last_name }}</span>
         {%- if site.impressum_path -%}
-        <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Imprint</a>
+        <span class="site-footer-dot" aria-hidden="true">·</span>
+        <a href="{{ site.impressum_path | relative_url }}">Imprint</a>
         {%- endif -%}
-        {%- if site.impressum_path and site.privacy_path %} <span aria-hidden="true">&middot;</span> {% endif -%}
         {%- if site.privacy_path -%}
-        <a href="{{ site.url }}{{ site.baseurl }}{{ site.privacy_path }}">Privacy</a>
+        <span class="site-footer-dot" aria-hidden="true">·</span>
+        <a href="{{ site.privacy_path | relative_url }}">Privacy</a>
         {%- endif -%}
-        {%- if site.privacy_path and site.terms_path %} <span aria-hidden="true">&middot;</span> {% endif -%}
         {%- if site.terms_path -%}
-        <a href="{{ site.url }}{{ site.baseurl }}{{ site.terms_path }}">Terms</a>
+        <span class="site-footer-dot" aria-hidden="true">·</span>
+        <a href="{{ site.terms_path | relative_url }}">Terms</a>
         {%- endif -%}
-      </span>
-      {%- if site.last_updated -%}
-      Last updated: {{ "now" | date: '%B %d, %Y' }}.
-      {%- endif %}
-    </div>
-    <div class="footer-social" style="font-size: 1.2rem; display: flex; gap: 1rem; align-items: center;">
-      {% include social.html %}
+      </div>
+
+      <div class="site-footer-socials" aria-label="Social links">
+        {%- if site.github_username -%}
+        <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener noreferrer" title="GitHub (@{{ site.github_username }})" aria-label="GitHub">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" />
+          </svg>
+        </a>
+        {%- endif -%}
+        {%- if site.x_username -%}
+        <a href="https://x.com/{{ site.x_username }}" target="_blank" rel="noopener noreferrer" title="X (@{{ site.x_username }})" aria-label="X">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4l11.733 16h4.267l-11.733 -16z" />
+            <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772" />
+          </svg>
+        </a>
+        {%- endif -%}
+        {%- if site.linkedin_username -%}
+        <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener noreferrer" title="LinkedIn ({{ site.linkedin_username }})" aria-label="LinkedIn">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8 11v5" />
+            <path d="M8 8v.01" />
+            <path d="M12 16v-5" />
+            <path d="M16 16v-3a2 2 0 1 0 -4 0" />
+            <path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4z" />
+          </svg>
+        </a>
+        {%- endif -%}
+      </div>
     </div>
   </div>
 </footer>
-{%- else -%}
-<footer class="sticky-bottom mt-5">
-  <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
-    <div>
-      &copy; Copyright {{ site.time | date: '%Y' }} {{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}. {{
-      site.footer_text }}
-      <span class="footer-legal" style="margin-left: 0.25rem;">
-        {%- if site.impressum_path -%}
-        <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Imprint</a>
-        {%- endif -%}
-        {%- if site.impressum_path and site.privacy_path %} <span aria-hidden="true">&middot;</span> {% endif -%}
-        {%- if site.privacy_path -%}
-        <a href="{{ site.url }}{{ site.baseurl }}{{ site.privacy_path }}">Privacy</a>
-        {%- endif -%}
-        {%- if site.privacy_path and site.terms_path %} <span aria-hidden="true">&middot;</span> {% endif -%}
-        {%- if site.terms_path -%}
-        <a href="{{ site.url }}{{ site.baseurl }}{{ site.terms_path }}">Terms</a>
-        {%- endif -%}
-      </span>
-      {%- if site.last_updated -%}
-      Last updated: {{ "now" | date: '%B %d, %Y' }}.
-      {%- endif %}
-    </div>
-    <div class="footer-social" style="font-size: 1.2rem; display: flex; gap: 1rem; align-items: center;">
-      {% include social.html %}
-    </div>
-  </div>
-</footer>
-{%- endif %}

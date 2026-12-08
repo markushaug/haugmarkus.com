@@ -2,6 +2,7 @@
 layout: mywork
 title: My Work at SAP
 permalink: /mywork/
+sitemap: false
 ---
 
 <div class="owl-carousel owl-theme">

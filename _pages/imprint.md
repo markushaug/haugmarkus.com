@@ -2,7 +2,10 @@
 layout: default
 title: imprint
 permalink: /imprint
+sitemap: false
 ---
+
+<div class="chill-page" markdown="1">
 
 # Impressum
 
@@ -129,3 +132,5 @@ Die Verarbeitung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSG
 Die von Ihnen an uns per Kontaktanfragen übersandten Daten verbleiben bei uns, bis Sie uns zur Löschung auffordern, Ihre Einwilligung zur Speicherung widerrufen oder der Zweck für die Datenspeicherung entfällt (z. B. nach abgeschlossener Bearbeitung Ihres Anliegens). Zwingende gesetzliche Bestimmungen – insbesondere gesetzliche Aufbewahrungsfristen – bleiben unberührt.
 
 Quelle: https://www.e-recht24.de
+
+</div>

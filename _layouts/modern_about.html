@@ -3,526 +3,432 @@ layout: default
 ---
 
 <!-- modern_about.html -->
-<div class="modern-about">
-  <div class="hero-section">
-    <div class="hero-content">
-      <h1 class="name">{{ site.first_name }} {{ site.last_name }}</h1>
-      <p class="tagline">Tech Lead & Product Owner | Cloud Native & AI | Global Speaker</p>
+<div class="chill-home">
+  <!-- Hero -->
+  <section class="chill-hero">
+    <a href="{{ '/about/' | relative_url }}" class="chill-avatar-wrap" title="About Markus">
+      <img
+        src="{{ '/assets/img/markus_haug.jpeg' | relative_url }}"
+        alt="{{ site.first_name }} {{ site.last_name }}"
+        class="chill-avatar"
+      >
+    </a>
 
-      <div class="intro">
-        <style>
-          .custom-link-black {
-            color: #111 !important;
-            text-decoration: none;
-            transition: text-decoration 0.2s;
-            font-weight: 600;
-          }
-          .custom-link-black:hover,
-          .custom-link-black:focus {
-            text-decoration: underline;
-          }
-        </style>
-        <p>
-          Currently, I work at <a href="https://sap.com" target="_blank" class="custom-link-black">SAP</a>, focusing on core AI products, development frameworks, and cloud infrastructure. My primary mission is technical enablement: I engineer and ship developer education at scale, with content distributed across SAP Learning, Coursera, and live events, reaching millions of learners globally.
-        </p>
-        <p>
-          Internally, I also serve as the product owner and technical lead for a highly specialized <strong>agentic AI layer</strong>. I architected and lead the engineering of this advanced system, which autonomously generates, updates, and scales complex technical content for fast-moving product cycles. Integrated directly across our core learning platforms, it drastically reduces time-to-market for educational content. Beyond product development, I regularly design and deliver hands-on technical deep-dives for Fortune 500 & Big 4 engineering teams on cloud architecture and enterprise systems.
-        </p>
-      </div>
+    <div class="chill-hero-body">
+      <h1 class="chill-greeting">Hi, I am <a href="https://x.com/{{ site.x_username }}" target="_blank" rel="noopener noreferrer">@{{ site.x_username }}</a>.</h1>
+      <p class="chill-bio">
+        I like coding and building systems that scale. At <a href="https://sap.com" target="_blank" rel="noopener noreferrer">SAP</a> since May 2020, working across cloud architectures, container platforms, developer frameworks, and agentic AI (enterprise agent builders, governance, and internal platforms).
+      </p>
+      <p class="chill-bio">
+        Outside of that I write, ship software on the side, and give conference talks and live demos around the world. <a href="{{ '/about/' | relative_url }}" class="chill-about-link">More about me →</a>
+      </p>
 
-      <div class="wwm-cta-row" style="margin-top: 2rem;">
-        <a href="/work-with-me/" class="wwm-btn wwm-btn-primary">
-          Work with me →
-        </a>
-        <a href="https://linkedin.com/in/haugmarkus" class="wwm-btn wwm-btn-ghost">
-          Connect on LinkedIn
-        </a>
+      <div class="chill-hero-actions">
+        <div class="chill-socials" aria-label="Social links">
+          <a
+            href="https://github.com/{{ site.github_username }}"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="chill-social-link"
+            title="GitHub (@{{ site.github_username }})"
+            aria-label="GitHub"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" />
+            </svg>
+          </a>
+          <a
+            href="https://x.com/{{ site.x_username }}"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="chill-social-link"
+            title="X (@{{ site.x_username }})"
+            aria-label="X"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4l11.733 16h4.267l-11.733 -16z" />
+              <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772" />
+            </svg>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/{{ site.linkedin_username }}"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="chill-social-link"
+            title="LinkedIn ({{ site.linkedin_username }})"
+            aria-label="LinkedIn"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M8 11v5" />
+              <path d="M8 8v.01" />
+              <path d="M12 16v-5" />
+              <path d="M16 16v-3a2 2 0 1 0 -4 0" />
+              <path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4z" />
+            </svg>
+          </a>
+        </div>
+
+        {% include antibot_email.html %}
       </div>
     </div>
+  </section>
 
-    <div class="profile-section">
-      <div class="profile-image">
-        <img src="{{ '/assets/img/markus_haug.jpeg' | relative_url }}" alt="{{ site.first_name }} {{ site.last_name }}"
-          class="{% if page.profile.image_circular %}circular{% endif %}">
+  <hr class="chill-divider" aria-hidden="true">
+
+  <!-- Publications -->
+  <section id="publications" class="chill-section">
+    <p class="chill-eyebrow">Publications</p>
+
+    <div class="chill-pub">
+      <a href="https://link.springer.com/chapter/10.1007/978-3-031-87647-9_25" target="_blank" rel="noopener noreferrer" class="chill-post-title">
+        Anomaly Detection for Cyber Security Applications
+      </a>
+      <div class="chill-post-meta">2025 · ACR'25 (Advances in Computing Research) · Springer</div>
+      <p class="chill-post-desc">
+        Peer-reviewed research exploring deep learning and generative models for real-time cybersecurity anomaly detection.
+      </p>
+      <div class="chill-pub-links">
+        <a href="https://link.springer.com/chapter/10.1007/978-3-031-87647-9_25" target="_blank" rel="noopener noreferrer" class="chill-chip">Springer</a>
+        <a href="https://arxiv.org/pdf/2504.18771" target="_blank" rel="noopener noreferrer" class="chill-chip">arXiv PDF</a>
+        <a href="https://github.com/markushaug/acr-25" target="_blank" rel="noopener noreferrer" class="chill-chip">GitHub Code</a>
       </div>
     </div>
-  </div>
+  </section>
 
-  <div class="content-sections">
-    <section id="research">
-      <h2>Publications</h2>
-      
-      <div class="research-table">
-        <div class="research-row">
-          <div class="research-year">2025</div>
-          <div class="research-content">
-            <div class="research-title">
-              <a href="https://link.springer.com/chapter/10.1007/978-3-031-87647-9_25">Anomaly Detection for Cyber Security Applications</a>
-              <div class="research-links">
-                <a href="https://link.springer.com/chapter/10.1007/978-3-031-87647-9_25" class="research-link" title="View Paper" target="_blank">
-                  <i class="fas fa-file-alt"></i>
-                </a>
-                <a href="https://arxiv.org/pdf/2504.18771" class="research-link" title="arXiv" target="_blank">
-                  <span style="font-size: 0.85rem; font-weight: 600;">arXiv</span>
-                </a>
-                <a href="https://github.com/markushaug/acr-25" class="research-link" title="GitHub Repository" target="_blank">
-                  <i class="fab fa-github"></i>
-                </a>
-              </div>
-            </div>
-            <div class="research-venue">ACR'25 — Advances in Computing Research</div>
-            <div class="research-description">Machine learning approaches for anomaly detection in cybersecurity, focusing on deep learning and generative models to identify and mitigate security threats in real-time systems.</div>
-          </div>
-        </div>
-      </div>
+  <hr class="chill-divider" aria-hidden="true">
 
-      <div class="cards-container" style="margin-top: 2rem;">
-        <div class="card">
-          <h3>Research Interests</h3>
-          <ul>
-            <li>Machine Learning & Deep Learning</li>
-            <li>Generative Models & AI</li>
-            <li>NLP and Computer Vision</li>
-            <li>Multi-Agent Systems</li>
-            <li>Cybersecurity Applications of ML</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>Academic Background</h3>
-          <ul>
-            <li>B.Sc. in Business Informatics (Focus: Deep Learning)</li>
-            <li>Studies in Strategic Management at <a href="https://www.worc.ox.ac.uk/">Worcester College, University of Oxford</a></li>
-          </ul>
-        </div>
-      </div>
-    </section>
+  <!-- Highlighted Blogs -->
+  <section id="writing" class="chill-section">
+    <div class="chill-section-head">
+      <p class="chill-eyebrow">Highlighted Blogs</p>
+      <a href="{{ '/blog/' | relative_url }}" class="chill-more-link">All posts →</a>
+    </div>
 
-    <section id="professional-experience">
-      <h2>Professional Experience</h2>
-      <div class="cards-container">
-        <div class="card highlight-card">
-          <h3>Senior Product Learning Specialist at SAP</h3>
-          <p>Leading global enablement strategy across product, developer, and partner audiences — and co-leading SME Studio, an AI-native content platform that ships at SAP scale.</p>
-          <ul>
-            <li>Designing systems reaching 4.5M+ learners annually</li>
-            <li>Powering 2.9M+ active learners via AI-native platforms</li>
-            <li>Speaking globally at flagship tech events and conferences</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>Independent Engineering & Advisory</h3>
-          <p>I take on a small number of advisory and build engagements each year — from architecture reviews to shipping a real MVP. Lean, focused, and senior throughout.</p>
-          <ul>
-            <li>Software engineering</li>
-            <li>AI / ML engineering</li>
-            <li>Web & app development</li>
-            <li>MVP & product development</li>
-          </ul>
-          <div class="card-cta">
-            <a href="/work-with-me/" class="wwm-btn wwm-btn-primary">
-              Work with me →
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </div>
+    <ul class="chill-post-list">
+      <li class="chill-post-item">
+        <a href="https://community.sap.com/t5/technology-blogs-by-sap/start-learning-sap-build-and-become-a-citizen-developer/ba-p/13565058" target="_blank" rel="noopener noreferrer" class="chill-post-title">
+          Start Learning SAP Build and Become a Citizen Developer
+        </a>
+        <div class="chill-post-meta">2023 · SAP Community</div>
+        <p class="chill-post-desc">A practical entry point into low-code, no-code, and citizen development with SAP Build.</p>
+      </li>
+
+      <li class="chill-post-item">
+        <a href="https://community.sap.com/t5/technology-blogs-by-sap/get-hands-on-with-sap-products-free-practice-system-access-on-learning-sap/ba-p/13562190" target="_blank" rel="noopener noreferrer" class="chill-post-title">
+          Get Hands-on with SAP Products: Free Practice System Access on learning.sap.com
+        </a>
+        <div class="chill-post-meta">2023 · SAP Community</div>
+        <p class="chill-post-desc">How developers can spin up free hands-on SAP practice environments directly from learning.sap.com.</p>
+      </li>
+
+      <li class="chill-post-item">
+        <a href="https://community.sap.com/t5/technology-blogs-by-sap/5-surprising-benefits-of-learning-sap-technologies-for-cloud-native/ba-p/13548713" target="_blank" rel="noopener noreferrer" class="chill-post-title">
+          5 Surprising Benefits of Learning SAP Technologies for Cloud-Native Developers
+        </a>
+        <div class="chill-post-meta">2022 · SAP Community</div>
+        <p class="chill-post-desc">Why cloud-native and Kubernetes engineers should care about SAP BTP, Kyma, and CAP.</p>
+      </li>
+
+      <li class="chill-post-item">
+        <a href="https://community.sap.com/t5/technology-blogs-by-sap/building-your-career-as-an-sap-cloud-developer/ba-p/13532878" target="_blank" rel="noopener noreferrer" class="chill-post-title">
+          Building Your Career as an SAP Cloud Developer
+        </a>
+        <div class="chill-post-meta">2022 · SAP Community</div>
+        <p class="chill-post-desc">A hands-on roadmap for getting started with SAP Business Technology Platform and cloud dev.</p>
+      </li>
+
+      <li class="chill-post-item">
+        <a href="https://community.sap.com/t5/technology-blogs-by-sap/getting-started-with-side-by-side-extension-on-the-sap-btp/ba-p/13518582" target="_blank" rel="noopener noreferrer" class="chill-post-title">
+          Getting Started with Side-by-Side Extension on the SAP BTP
+        </a>
+        <div class="chill-post-meta">2021 · SAP Community</div>
+        <p class="chill-post-desc">Patterns and tooling for building clean-core, side-by-side cloud extensions on SAP BTP.</p>
+      </li>
+    </ul>
+  </section>
 </div>
 
 <style>
-  .modern-about {
-    max-width: 1000px;
+  .chill-home {
+    max-width: 720px;
     margin: 0 auto;
-    padding: 2rem 0;
+    padding: 0 0 3.5rem;
+    color: #18181b;
   }
 
-  .hero-section {
-    display: grid;
-    grid-template-columns: 1.6fr 1fr;
-    gap: 3rem;
-    align-items: center;
-    margin-bottom: 3rem;
+  .chill-home a {
+    transition: color 0.15s ease;
   }
 
-  .hero-content {
-    padding-right: 2rem;
+  /* Hero */
+  .chill-hero {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.85rem;
+    padding: 0.25rem 0 2rem;
   }
 
-  .name {
-    font-size: 3.5rem;
+  .chill-avatar-wrap {
+    flex-shrink: 0;
+    display: block;
+  }
+
+  .chill-avatar-wrap:hover {
+    text-decoration: none;
+  }
+
+  .chill-avatar {
+    width: 136px;
+    height: 136px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .chill-avatar:hover {
+    transform: scale(1.04);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+  }
+
+  .chill-hero-body {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .chill-greeting {
+    font-size: 1.65rem;
     font-weight: 700;
-    margin: 0;
-    line-height: 1.2;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    color: #111;
+    margin: 0 0 0.7rem;
+  }
+
+  .chill-greeting a {
+    color: #006cac;
+    text-decoration: none;
+  }
+
+  .chill-greeting a:hover {
+    text-decoration: underline;
+    text-decoration-style: dashed;
+    text-underline-offset: 5px;
+  }
+
+  .chill-bio {
+    font-size: 0.98rem;
+    line-height: 1.65;
+    color: #3f3f46;
+    margin: 0 0 0.6rem;
+  }
+
+  .chill-bio a {
+    color: #111;
+    font-weight: 500;
+    text-decoration: underline;
+    text-decoration-color: rgba(0, 0, 0, 0.25);
+    text-decoration-style: dashed;
+    text-underline-offset: 4px;
+  }
+
+  .chill-bio a:hover {
+    color: #006cac;
+    text-decoration-color: #006cac;
+  }
+
+  .chill-bio a.chill-about-link {
+    color: #006cac;
+    text-decoration: none;
     white-space: nowrap;
   }
 
-  .tagline {
-    font-size: 1rem;
-    color: #666;
-    margin: 1rem 0 2rem;
-  }
-
-  .intro {
-    font-size: 1rem;
-    line-height: 1.5;
-    color: #444;
-    margin-bottom: 2rem;
-  }
-
-  .location-info {
-    font-size: 1rem;
-    color: #666;
-  }
-
-  .location-info p {
-    margin: 0.5rem 0;
-  }
-
-
-
-
-
-
-
-
-
-
-
-
-  .profile-section {
-    text-align: center;
-  }
-
-  .profile-image {
-    margin-bottom: 1rem;
-  }
-
-  .role {
-    font-size: 1.1rem;
-    color: #666;
-    margin: 0.5rem 0;
-    font-weight: 400;
-  }
-
-  .profile-image img {
-    width: 100%;
-    max-width: 350px;
-    height: auto;
-    border-radius: 1rem;
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-  }
-
-  .profile-image img.circular {
-    border-radius: 50%;
-  }
-
-  .card-cta {
-    margin-top: 1.5rem;
-    text-align: center;
-  }
-
-  .content-sections {
-    margin-top: 4rem;
-  }
-
-  .content-sections h2 {
-    font-size: 2rem;
-    margin: 3rem 0 2rem;
-    color: #333;
-  }
-
-  .cards-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 1.5rem;
-    margin: 1.5rem 0;
-  }
-
-  .card {
-    background: white;
-    border-radius: 0.8rem;
-    padding: 1.5rem;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-  }
-
-  .card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
-  }
-
-  .card h3 {
-    font-size: 1.3rem;
-    color: #333;
-    margin: 0 0 0.8rem;
-    padding-bottom: 0.8rem;
-    border-bottom: 2px solid #f0f0f0;
-  }
-
-  .card p {
-    font-size: 1rem;
-    line-height: 1.5;
-    color: #555;
-    margin-bottom: 0.8rem;
-  }
-
-  .card ul {
-    padding-left: 1.2rem;
-    margin: 0.5rem 0;
-    list-style-type: none;
-  }
-
-  .card li {
-    margin: 0.5rem 0;
-    font-size: 1rem;
-    line-height: 1.4;
-    color: #555;
-    position: relative;
-    padding-left: 1.2rem;
-  }
-
-  .card li:before {
-    content: "•";
-    color: #0366d6;
-    font-weight: bold;
-    position: absolute;
-    left: 0;
-  }
-
-  .highlight-card {
-    background: linear-gradient(135deg, #0366d6 0%, #0550ae 100%);
-    color: white;
-  }
-
-  .highlight-card h3,
-  .highlight-card p,
-  .highlight-card li {
-    color: white;
-  }
-
-  .highlight-card li:before {
-    color: #ffffff;
-  }
-
-  .highlight-card a {
-    color: rgba(255, 255, 255, 0.9);
+  .chill-bio a.chill-about-link:hover {
     text-decoration: underline;
+    text-decoration-style: dashed;
+    text-underline-offset: 4px;
   }
 
-  .highlight-card a:hover {
-    color: #ffffff;
-  }
-
-  .research-table {
-    margin: 2rem 0;
-    border: 1px solid #e8e8e8;
-    border-radius: 0.5rem;
-    overflow: hidden;
-    background: white;
-  }
-
-  .research-row {
-    display: grid;
-    grid-template-columns: 80px 1fr;
-    border-bottom: 1px solid #f0f0f0;
-    transition: background-color 0.2s ease;
-  }
-
-  .research-row:last-child {
-    border-bottom: none;
-  }
-
-  .research-row:hover {
-    background-color: #fafafa;
-  }
-
-  .research-year {
-    padding: 1.5rem 1.2rem;
-    background: linear-gradient(135deg, #f8f9fa 0%, #f0f2f5 100%);
-    border-right: 1px solid #e8e8e8;
-    font-weight: 600;
-    font-size: 1.1rem;
-    color: #0366d6;
+  .chill-hero-actions {
+    margin-top: 1.2rem;
     display: flex;
-    align-items: flex-start;
-    text-align: center;
-    justify-content: center;
-  }
-
-  .research-content {
-    padding: 1.5rem 2rem;
-  }
-
-  .research-title {
-    margin-bottom: 0.5rem;
-    display: flex;
+    flex-wrap: wrap;
     align-items: center;
+    gap: 0.85rem 1.25rem;
+  }
+
+  .chill-socials {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+
+  .chill-social-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    color: #3f3f46 !important;
+    transition: color 0.15s ease, transform 0.15s ease, background 0.15s ease;
+  }
+
+  .chill-social-link:hover {
+    color: #006cac !important;
+    background: rgba(0, 108, 172, 0.06);
+    transform: rotate(6deg);
+    text-decoration: none;
+  }
+
+  /* Dividers & Sections */
+  .chill-divider {
+    border: 0;
+    border-top: 1px solid #eaeaea;
+    margin: 0;
+  }
+
+  .chill-section {
+    padding: 2.25rem 0;
+  }
+
+  .chill-section-head {
+    display: flex;
+    align-items: baseline;
     justify-content: space-between;
     gap: 1rem;
+    margin-bottom: 1.25rem;
   }
 
-  .research-title > a {
-    font-size: 1.15rem;
+  .chill-eyebrow {
+    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 0.74rem;
     font-weight: 600;
-    color: #333;
-    text-decoration: none;
-    transition: color 0.2s ease;
-    flex: 1;
+    color: #71717a;
+    margin: 0 0 1.25rem;
   }
 
-  .research-title > a:hover {
-    color: #0366d6;
+  .chill-section-head .chill-eyebrow {
+    margin-bottom: 0;
+  }
+
+  .chill-more-link {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #52525b !important;
+    text-decoration: none;
+  }
+
+  .chill-more-link:hover {
+    color: #006cac !important;
     text-decoration: underline;
+    text-decoration-style: dashed;
+    text-underline-offset: 4px;
   }
 
-  .research-links {
-    display: flex;
-    gap: 0.75rem;
-    align-items: center;
+  /* Blogs / Writing List */
+  .chill-post-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
   }
 
-  .research-link {
-    color: #666;
-    font-size: 1.1rem;
+  .chill-post-item {
+    margin: 0 0 1.65rem;
+  }
+
+  .chill-post-item:last-child {
+    margin-bottom: 0;
+  }
+
+  .chill-post-title {
+    display: inline-block;
+    font-size: 1.08rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #006cac !important;
     text-decoration: none;
-    transition: all 0.2s ease;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 32px;
-    height: 32px;
-    border-radius: 4px;
   }
 
-  .research-link:hover {
-    color: #0366d6;
-    background-color: #f0f7ff;
+  .chill-post-title:hover {
+    text-decoration: underline;
+    text-decoration-style: dashed;
+    text-underline-offset: 4px;
+  }
+
+  .chill-post-meta {
+    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+    font-size: 0.78rem;
+    color: #71717a;
+    margin: 0.25rem 0 0.35rem;
+  }
+
+  .chill-post-desc {
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: #52525b;
+    margin: 0;
+  }
+
+  /* Publications */
+  .chill-pub {
+    margin-bottom: 0;
+  }
+
+  .chill-pub-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: 0.8rem;
+  }
+
+  .chill-chip {
+    display: inline-flex;
+    align-items: center;
+    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+    font-size: 0.78rem;
+    color: #27272a !important;
+    background: #fff;
+    border: 1px solid #e4e4e7;
+    border-radius: 6px;
+    padding: 0.3rem 0.65rem;
+    text-decoration: none;
+    transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+  }
+
+  .chill-chip:hover {
+    border-color: #006cac;
+    color: #006cac !important;
+    background: rgba(0, 108, 172, 0.04);
     text-decoration: none;
   }
 
-  .research-link i {
-    font-size: 1rem;
-  }
-
-  .research-venue {
-    font-size: 0.95rem;
-    color: #666;
-    margin-bottom: 0.8rem;
-    font-style: italic;
-  }
-
-  .research-description {
-    font-size: 0.95rem;
-    line-height: 1.6;
-    color: #555;
-  }
-
-  .skills-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-    gap: 0.8rem;
-    margin: 0.8rem 0;
-  }
-
-  .skill-tag {
-    background: #f5f5f5;
-    padding: 0.4rem 0.8rem;
-    border-radius: 1.5rem;
-    text-align: center;
-    font-size: 0.9rem;
-    color: #444;
-    transition: background 0.3s ease;
-  }
-
-  .skill-tag:hover {
-    background: #e0e0e0;
-  }
-
-  @media (max-width: 768px) {
-    .modern-about {
-      padding: 1rem 0;
+  @media (max-width: 640px) {
+    .chill-home {
+      padding: 0 0 2.75rem;
     }
 
-    .hero-section {
-      grid-template-columns: 1fr;
-      gap: 2rem;
-      margin-bottom: 2rem;
-    }
-
-    .hero-content {
-      padding: 0;
-      text-align: center;
-    }
-
-    .name {
-      font-size: 2rem;
-      margin-bottom: 0.5rem;
-    }
-
-    .tagline {
-      font-size: 1rem;
-      margin: 0.5rem 0 1rem;
-    }
-
-    .intro {
-      font-size: 1rem;
-      line-height: 1.5;
-      margin-bottom: 1.5rem;
-    }
-
-    .profile-section {
-      order: -1;
-      margin-bottom: 1rem;
-    }
-
-    .profile-image {
-      width: 180px;
-      height: 180px;
-      margin: 0 auto 1rem;
-    }
-
-    .profile-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .role {
-      font-size: 0.9rem;
-      margin: 0.5rem 0;
-    }
-
-
-
-
-    .research-row {
-      grid-template-columns: 1fr;
-    }
-
-    .research-year {
-      border-right: none;
-      border-bottom: 1px solid #e8e8e8;
-      padding: 1rem 1.2rem;
-      text-align: left;
-      justify-content: flex-start;
-    }
-
-    .research-content {
-      padding: 1.2rem 1.5rem;
-    }
-
-    .research-title {
+    .chill-hero {
       flex-direction: column;
-      align-items: flex-start;
-      gap: 0.5rem;
+      align-items: center;
+      text-align: center;
+      gap: 1.25rem;
+      padding-bottom: 1.75rem;
     }
 
-    .research-title > a {
-      font-size: 1.05rem;
+    .chill-avatar {
+      width: 116px;
+      height: 116px;
     }
 
-    .research-links {
-      align-self: flex-start;
+    .chill-greeting {
+      font-size: 1.45rem;
+    }
+
+    .chill-hero-actions {
+      justify-content: center;
     }
   }
 </style>

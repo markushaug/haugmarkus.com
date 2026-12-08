@@ -8,11 +8,10 @@ middle_name:
 last_name: Haug
 email: mh@haugmarkus.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Markus Haug - AI Platform Lead & Generative AI Researcher.
+  Markus Haug (@markushaug_). Lead engineer and product owner at SAP working across cloud architectures, container platforms, developer frameworks, and enterprise agentic AI.
 footer_text: >
-job_title: Senior Product Learning Specialist at SAP & AI Researcher
-alumni_of: IU International University of Applied Sciences
-keywords: markus haug, markus haug sap, sap, deep learning, ai, machine learning, generative ai, computer science, software engineering, markus haug computer science, markus haug informatik, markus haug heilbronn, markus haug stuttgart, markus haug, würzburg
+job_title: Lead Engineer & Product Owner, Agentic AI Platforms at SAP
+keywords: markus haug, @markushaug_, markushaug, markus haug sap, sap, sap btp, cloud architecture, container platforms, kubernetes, kyma, cloud foundry, sap cap, agentic ai, joule, joule studio, ai governance, sap hana, abap, iot, deep learning, machine learning, generative ai, software engineering
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: favicon.ico # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -22,8 +21,6 @@ last_updated: false # set to true if you want to display last updated in the foo
 impressum_path: /imprint # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
 privacy_path: /privacy # set to path to include privacy policy link in the footer (required by GDPR)
 terms_path: /terms # set to path to include terms of service link in the footer
-
-og_image: true # set to true if you want to display the og:image meta tag in the head
 
 # -----------------------------------------------------------------------------
 # Theme
@@ -49,7 +46,7 @@ rss_icon: false
 # Layout
 # -----------------------------------------------------------------------------
 
-navbar_fixed: true
+navbar_fixed: false
 footer_fixed: false
 
 # Dimensions
@@ -64,7 +61,7 @@ max_width: 1000px
 # see https://schema.org/docs/faq.html for more information
 serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: true # Include Schema.org in the HTML head
-og_image: true # The site-wide (default for all links) Open Graph preview image
+og_image: https://haugmarkus.com/assets/img/markus_haug.jpeg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Social integration
@@ -72,7 +69,7 @@ og_image: true # The site-wide (default for all links) Open Graph preview image
 
 github_username: markushaug # your GitHub user name
 linkedin_username: haugmarkus # your LinkedIn user name
-x_username: _markushaug_ # your X user name
+x_username: markushaug_ # your X user name
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -125,9 +122,7 @@ disqus_shortname: al-folio # put your disqus shortname
 # External sources.
 # If you have blog posts published on medium.com or other external sources,
 # you can display them in your blog by adding a link to the RSS feed.
-external_sources:
-  - name: medium.com
-    rss_url: https://medium.com/@al-folio/feed
+external_sources: []
 
 # -----------------------------------------------------------------------------
 # Collections
@@ -348,7 +343,7 @@ enable_darkmode: false # enables switching between light/dark modes
 enable_navbar_social: false # enables displaying social links in the navbar on the about page
 enable_project_categories: true # enables categorization of projects into multiple categories
 enable_medium_zoom: true # enables image zoom feature (as on medium.com)
-enable_progressbar: true # enables a horizontal progress bar linked to the vertical scroll position
+enable_progressbar: false # enables a horizontal progress bar linked to the vertical scroll position
 
 # -----------------------------------------------------------------------------
 # Library versions
