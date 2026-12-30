@@ -3,7 +3,7 @@ layout: default
 permalink: /teaching/
 title: teaching
 nav: true
-nav_order: 3
+nav_order: 4
 description: SAP Learning courses authored and taught by Markus Haug on Joule Studio, SAP BTP, Kyma Runtime, and SAP Business Application Studio.
 ---
 

@@ -38,7 +38,7 @@ description: "About Markus Haug (@markushaug_): cloud architectures, container p
           Lately, I'm focused on agentic AI platforms, agent builders, and agent runtimes. I work as the lead engineer and product owner for an internal agentic authoring infrastructure: a fleet of specialized agents helping thousands of subject matter experts collaborate, build, and maintain technical content for <a href="https://learning.sap.com" target="_blank" rel="noopener noreferrer">learning.sap.com</a> (serving a pretty massive global audience). On the product side, I also work closely around SAP's <a href="https://www.sap.com/products/artificial-intelligence/ai-assistant.html" target="_blank" rel="noopener noreferrer">Business AI and Joule</a> ecosystem, including agent studios, custom AI agents, and agent governance.
         </p>
         <p>
-          Outside of SAP, I tinker with independent software and write occasionally. Feel free to check out <a href="{{ '/my-work-at-sap/' | relative_url }}">my work at SAP</a>, or browse my <a href="{{ '/teaching/' | relative_url }}">courses</a> and <a href="{{ '/blog/' | relative_url }}">blogs</a>.
+          Outside of SAP, I build <a href="{{ '/tools/' | relative_url }}">open-source security and developer tools for macOS</a> and write occasionally. Feel free to check out <a href="{{ '/my-work-at-sap/' | relative_url }}">my work at SAP</a>, or browse my <a href="{{ '/teaching/' | relative_url }}">courses</a> and <a href="{{ '/blog/' | relative_url }}">blogs</a>.
         </p>
       </div>
     </div>
